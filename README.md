@@ -276,3 +276,10 @@ You are free to use, modify, and distribute it under the terms of this license.
   If you like this project, consider giving it a ⭐ on GitHub.<br>
   Made with ❤️ by <a href="https://github.com/urjawadx">Jawad Ahmad</a>
 </p>
+
+
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+MIT © https://github.com/SelenaKaelel
+> If useful, please ⭐ Star.
