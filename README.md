@@ -283,3 +283,32 @@ You are free to use, modify, and distribute it under the terms of this license.
 [MIT](https://opensource.org/licenses/MIT)
 MIT © https://github.com/SelenaKaelel
 > If useful, please ⭐ Star.
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>JAWAD-MD-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:JAWAD-MD-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install JAWAD-MD-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
